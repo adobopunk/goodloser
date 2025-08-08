@@ -19,7 +19,7 @@ body {
 	margin: 0;
 	padding: 0;
 	font-family: u.$font;
-	background-color: var(--deep-water);
+	background-color: var(--bloody-red);
 	color: var(--murky-clouds);
 	justify-content: center;
 	overflow-x: hidden;
@@ -97,7 +97,7 @@ footer ul {
 
 a {
 	text-decoration: none;
-	color: var(--lilly-green);
+	color: var(--light-peach);
 	font-weight: 600;
 
 	transition-property: text-shadow, transform;
@@ -107,7 +107,7 @@ a {
 
 	&:hover {
 		text-decoration-thickness: 1px;
-		color: var(--lilly-green);
+		color: var(--light-peach);
 		text-shadow: 0 0 20px hsl(195, 77%, 50%);
 	}
 }

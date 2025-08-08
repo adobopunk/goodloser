@@ -75,7 +75,7 @@
 	&__featured-image {
 		display: block;
 		text-align: center;
-		border: 4px solid var(--lilly-green);
+		border: 4px solid var(--light-peach);
 		box-shadow: 0 10px 10px hsla(210, 100%, 5%, 0.503);
 		max-width: 600px;
 		margin: 10px auto;
@@ -125,7 +125,7 @@
 		&__number {
 			font-family: u.$silly-font;
 			font-size: u.rem(200);
-			-webkit-text-stroke: 2px var(--lilly-green);
+			-webkit-text-stroke: 2px var(--light-peach);
 			color: hsla(112, 44%, 55%, 0);
 			animation: neon-flicker 12s alternate infinite;
 		}
@@ -315,6 +315,6 @@ figcaption {
 	gap: u.rem(80);
 }
 
-video {
-	margin-block: u.rem(20);
-}
+// video {
+// 	margin-block: u.rem(20);
+// }

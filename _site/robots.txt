@@ -53,7 +53,9 @@ Disallow: /
 User-agent: *
 Disallow: /
 
+User-agent: *
+Disallow: /
+Allow: /index.html
 
 
-
-Sitemap: https://tinypond.studio/sitemap.xml
+Sitemap: https://goodloser.me/sitemap.xml

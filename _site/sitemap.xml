@@ -1,124 +1,15 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    
-       
-        <url>
-            <loc>/contact/</loc>
-            
-            
-             <lastmod>2025-02-26T21:23:58.456Z</lastmod>
-            
+	 
+	<url>
+		<loc>/</loc>
 
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/team/</loc>
-            
-            
-             <lastmod>2025-02-26T21:23:58.457Z</lastmod>
-            
+		
+		<lastmod>2025-08-08T18:53:44.564Z</lastmod>
+		
 
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/work/</loc>
-            
-            
-             <lastmod>2025-02-26T21:23:58.457Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/apparel-showcase/</loc>
-            
-            
-             <lastmod>2025-05-10T16:46:11.358Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/deco-deco/</loc>
-            
-            
-             <lastmod>2025-05-10T16:46:11.359Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/hot-burger/</loc>
-            
-            
-             <lastmod>2025-05-10T16:46:11.359Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/in-queue/</loc>
-            
-            
-             <lastmod>2025-05-10T16:46:11.359Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/</loc>
-            
-            
-             <lastmod>2025-07-01T23:23:28.419Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/baehino/</loc>
-            
-            
-             <lastmod>2025-07-01T23:23:28.420Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
-       
-        <url>
-            <loc>/projects/ultracaius/</loc>
-            
-            
-             <lastmod>2025-07-01T23:23:28.420Z</lastmod>
-            
-
-            <changefreq>monthly</changefreq>
-        </url>
-        
-    
+		<changefreq>monthly</changefreq>
+	</url>
+	 
 </urlset>

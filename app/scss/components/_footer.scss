@@ -90,10 +90,10 @@
 		color: var(--murky-clouds);
 
 		&:hover {
-			color: var(--lilly-green);
+			color: var(--light-peach);
 
 			.footer__social-path {
-				fill: var(--lilly-green);
+				fill: var(--light-peach);
 			}
 		}
 	}
@@ -106,12 +106,12 @@
 		fill: var(--murky-clouds);
 
 		&:hover {
-			fill: var(--lilly-green);
+			fill: var(--light-peach);
 		}
 	}
 
 	&__email {
-		color: var(--lilly-green);
+		color: var(--light-peach);
 		transform: scale(1);
 		transition: text-shadow 100ms, transform 100ms; // Combine transition properties
 		transform-origin: center;
@@ -124,7 +124,7 @@
 		&:hover {
 			text-decoration-thickness: 1px;
 			transform: scale(1.05);
-			color: var(--lilly-green);
+			color: var(--light-peach);
 			text-shadow: 0 0 20px hsla(195, 77%, 50%, 0.476);
 		}
 	}
@@ -155,7 +155,7 @@
 		&:hover {
 			text-decoration-thickness: 1px;
 			transform: scale(1.05);
-			color: var(--lilly-green);
+			color: var(--light-peach);
 			text-shadow: 0 0 20px hsla(195, 77%, 50%, 0.476);
 		}
 	}
@@ -208,8 +208,8 @@ textarea {
 	border: none;
 
 	&:focus {
-		outline: 4px solid var(--lilly-green);
-		box-shadow: 0 0 5px var(--lilly-green);
+		outline: 4px solid var(--light-peach);
+		box-shadow: 0 0 5px var(--light-peach);
 	}
 
 	/* Styles for the name and email fields */

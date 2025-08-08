@@ -36,13 +36,13 @@
 	// }
 
 	&.primary {
-		background-color: var(--lilly-green);
-		color: var(--deep-water);
-		border: u.rem(2) solid var(--lilly-green);
+		background-color: var(--light-peach);
+		color: var(--bloody-red);
+		border: u.rem(2) solid var(--light-peach);
 
 		&:hover {
-			background-color: var(--lilly-green);
-			border: u.rem(2) solid var(--lilly-green);
+			background-color: var(--light-peach);
+			border: u.rem(2) solid var(--light-peach);
 			color: var(--murky-clouds);
 			filter: drop-shadow(0 0 20px hsla(112, 44%, 55%, 0.452));
 		}
@@ -52,15 +52,15 @@
 			border: u.rem(2) solid var(--button-primary-white-bg);
 
 			&:hover {
-				color: var(--deep-water);
+				color: var(--bloody-red);
 			}
 		}
 	}
 
 	&.secondary {
-		background-color: var(--blue-fog);
-		color: var(--deep-water);
-		border: u.rem(3) solid var(--blue-fog);
+		background-color: var(--sailor-blue);
+		color: var(--bloody-red);
+		border: u.rem(3) solid var(--sailor-blue);
 
 		&:hover {
 			color: var(--murky-clouds);
@@ -68,17 +68,17 @@
 		}
 	}
 	&.tertiary {
-		background-color: var(--lilly-green);
-		color: var(--deep-water);
-		border: u.rem(2) solid var(--lilly-green);
+		background-color: var(--light-peach);
+		color: var(--bloody-red);
+		border: u.rem(2) solid var(--light-peach);
 		font-size: u.rem(18);
 		align-self: center;
 		cursor: pointer;
 		margin-block: 0;
 
 		&:hover {
-			background-color: var(--lilly-green);
-			border: u.rem(2) solid var(--lilly-green);
+			background-color: var(--light-peach);
+			border: u.rem(2) solid var(--light-peach);
 			color: var(--murky-clouds);
 			filter: drop-shadow(0 0 20px hsla(112, 44%, 55%, 0.452));
 		}
